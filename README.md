@@ -188,6 +188,15 @@ Atualmente, o projeto encontra-se na etapa de concepção e planejamento empresa
 
 Este repositório documenta a proposta de negócio e acompanhará suas futuras etapas de validação e desenvolvimento.
 
+## Documentação
+
+- [Painel científico — 41ª JAI UFSM](docs/painel-cientifico-jai-2026.pdf)
+- [Plano de negócios — versão acadêmica](docs/plano-de-negocios-versao-academica.pdf)
+
+O plano de negócios corresponde à versão acadêmica
+desenvolvida em 2026, com projeções preliminares
+sujeitas a revisão e validação.
+
 ## Autora
 
 **Sarah Bueno Rocha**
