@@ -6,7 +6,7 @@
 ![AI](https://img.shields.io/badge/Technology-Artificial%20Intelligence-blue)
 ![Innovation](https://img.shields.io/badge/Focus-Innovation%20%26%20Inclusion-orange)
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
 O **Divine Black’s Studio** é uma proposta de empreendimento BeautyTech que integra inteligência artificial, empreendedorismo, representatividade e personalização de serviços de beleza voltados ao público feminino negro.
 
@@ -14,7 +14,7 @@ O projeto foi desenvolvido no curso de Ciência de Dados e Inteligência Artific
 
 A iniciativa busca conectar tecnologia e beleza afro, promovendo uma experiência de atendimento inclusiva, especializada e personalizada.
 
-## 🎯 Problema identificado
+## Problema identificado
 
 Apesar da expansão do mercado de beleza, mulheres negras ainda enfrentam dificuldades relacionadas a:
 
@@ -26,7 +26,7 @@ Apesar da expansão do mercado de beleza, mulheres negras ainda enfrentam dificu
 
 O projeto parte dessas necessidades para propor um modelo de negócio que combina inovação tecnológica e atendimento especializado.
 
-## 💡 Proposta de solução
+## Proposta de solução
 
 O empreendimento foi estruturado em três segmentos principais:
 
@@ -38,7 +38,7 @@ O empreendimento foi estruturado em três segmentos principais:
 
 O diferencial competitivo consiste na integração entre esses serviços e ferramentas de inteligência artificial para apoiar recomendações personalizadas.
 
-## 🤖 Aplicação da Inteligência Artificial
+## Aplicação da Inteligência Artificial
 
 A proposta tecnológica prevê a utilização de inteligência artificial como ferramenta de apoio à experiência da cliente.
 
@@ -69,7 +69,7 @@ flowchart TD
     H --> I[Avaliação e melhoria do sistema]
 ```
 
-## 🛠️ Stack tecnológica proposta
+## Stack tecnológica proposta
 
 As seguintes tecnologias serão avaliadas durante o desenvolvimento do futuro MVP:
 
@@ -85,7 +85,7 @@ As seguintes tecnologias serão avaliadas durante o desenvolvimento do futuro MV
 
 A arquitetura e a seleção definitiva das tecnologias serão validadas durante a implementação.
 
-## 📊 Planejamento estratégico e empresarial
+## Planejamento estratégico e empresarial
 
 O plano de negócios contempla:
 
@@ -114,7 +114,7 @@ Os valores representam projeções acadêmicas, não resultados financeiros real
 
 A análise preliminar identificou a necessidade de otimização dos custos operacionais e revisão das premissas financeiras para alcançar a viabilidade econômica do empreendimento.
 
-## 🔐 Ética, inclusão e privacidade
+## Ética, inclusão e privacidade
 
 O desenvolvimento tecnológico deverá considerar:
 
@@ -127,7 +127,7 @@ O desenvolvimento tecnológico deverá considerar:
 
 A inteligência artificial será utilizada como ferramenta de apoio, respeitando as preferências individuais e a diversidade das usuárias.
 
-## 🚀 Roadmap
+## Roadmap
 
 ### Fase 1 — Concepção e planejamento
 
@@ -164,15 +164,15 @@ A inteligência artificial será utilizada como ferramenta de apoio, respeitando
 - [ ] Aprimoramento do modelo de negócio
 - [ ] Avaliação de possibilidades de expansão
 
-## 🎓 Apresentação científica
+## Apresentação científica
 
 O projeto foi apresentado na **41ª Jornada Acadêmica Integrada (JAI)** da Universidade Federal de Santa Maria, em 2026.
 
 A apresentação abordou a integração entre empreendedorismo, beleza afro, planejamento empresarial e inteligência artificial.
 
-📄 [Acessar apresentação científica](https://docs.google.com/presentation/d/1Gro1IBlp2CQjmv-VbH1pQn2yKCyoqqhc/edit?usp=sharing)
+ [Acessar apresentação científica](https://docs.google.com/presentation/d/1Gro1IBlp2CQjmv-VbH1pQn2yKCyoqqhc/edit?usp=sharing)
 
-## 🌍 Impacto esperado
+## Impacto esperado
 
 O Divine Black’s Studio busca contribuir para:
 
@@ -192,7 +192,7 @@ Este repositório documenta a proposta de negócio e acompanhará suas futuras e
 
 **Sarah Bueno Rocha**
 
-Graduanda em Ciência de Dados e Inteligência Artificial — Universidade Federal de Santa Maria (UFSM).
+Graduanda em Ciência de Dados e Inteligência Artificial - Universidade Federal de Santa Maria (UFSM).
 
 Interesses: Inteligência Artificial, Ciência de Dados, inovação, empreendedorismo e desenvolvimento de soluções tecnológicas.
 
